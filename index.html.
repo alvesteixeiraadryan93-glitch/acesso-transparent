@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acesso Transparente</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: white;
+}
+header {
+  padding: 22px;
+  text-align: center;
+  background: #111d31;
+  border-bottom: 1px solid #263b58;
+}
+h1 { color: #55b8ff; }
+main {
+  max-width: 650px;
+  margin: 55px auto;
+  padding: 25px;
+}
+.card {
+  background: #17243a;
+  padding: 28px;
+  border-radius: 15px;
+  text-align: center;
+}
+p {
+  color: #c5d1e0;
+  line-height: 1.7;
+}
+button {
+  background: #1685e5;
+  color: white;
+  border: 0;
+  border-radius: 9px;
+  padding: 13px 22px;
+  font-size: 16px;
+  margin-top: 15px;
+}
+footer {
+  text-align: center;
+  color: #91a2b8;
+  padding: 25px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Acesso Transparente</h1>
+  <p>Informação e transparência em um só lugar.</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>Bem-vindo!</h2>
+    <p>
+      Este projeto busca oferecer transparência
+      sobre o funcionamento dos registros de acesso.
+    </p>
+    <p>
+      Qualquer coleta de dados será informada
+      de maneira clara aos visitantes.
+    </p>
+    <button onclick="alert('Obrigado por visitar o projeto!')">
+      Conhecer o projeto
+    </button>
+  </div>
+</main>
+
+<footer>
+  Acesso Transparente © 2026
+</footer>
+</body>
+</html>
